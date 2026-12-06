@@ -1,0 +1,91 @@
+{
+  "note": "Cheap, local, seasonal foods. Prices and availability vary \u2014 use what is in season in Mangaluru / Karnataka.",
+  "meals": [
+    {
+      "day": "Monday",
+      "tiffin": "Ragi dosa + curd",
+      "protein": "11g",
+      "why": "Ragi gives calcium and iron; curd adds protein.",
+      "ironNote": "Iron and calcium from ragi; vitamin C from a small orange helps absorb iron.",
+      "shopping": [
+        "Ragi flour",
+        "Curd",
+        "Coriander"
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "tiffin": "Veg pulao + dal",
+      "protein": "13g",
+      "why": "Rice + dal together make a complete protein.",
+      "ironNote": "Dal gives iron and protein; carrot adds vitamin A.",
+      "shopping": [
+        "Rice",
+        "Toor dal",
+        "Carrot",
+        "Green peas"
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "tiffin": "Paneer paratha + guava",
+      "protein": "14g",
+      "why": "Paneer is protein-rich and filling.",
+      "ironNote": "Guava gives vitamin C, which helps absorb iron from wheat.",
+      "shopping": [
+        "Whole-wheat atta",
+        "Paneer",
+        "Guava"
+      ]
+    },
+    {
+      "day": "Thursday",
+      "tiffin": "Moong chilla + chutney",
+      "protein": "12g",
+      "why": "Moong is light, high in protein and easy to digest.",
+      "ironNote": "Moong dal is a good source of iron; lemon in the chutney helps absorb it.",
+      "shopping": [
+        "Moong dal",
+        "Mint",
+        "Tomato"
+      ]
+    },
+    {
+      "day": "Friday",
+      "tiffin": "Idli + sambar",
+      "protein": "12g",
+      "why": "Light, easy to digest, and dal gives protein.",
+      "ironNote": "Iron from sambar dal; vitamin C from lemon helps absorb it.",
+      "shopping": [
+        "Idli batter",
+        "Sambar dal",
+        "Mixed veg"
+      ]
+    },
+    {
+      "day": "Saturday",
+      "tiffin": "Poha + peanuts",
+      "protein": "10g",
+      "why": "Quick to make, and peanuts make it filling.",
+      "ironNote": "Peanuts add protein and healthy fat; poha is light.",
+      "shopping": [
+        "Poha",
+        "Peanuts",
+        "Onion",
+        "Lemon"
+      ]
+    },
+    {
+      "day": "Sunday",
+      "tiffin": "Veg uttapam + curd",
+      "protein": "13g",
+      "why": "A filling weekend tiffin; vegetables add fibre and vitamins.",
+      "ironNote": "Vegetables in uttapam add fibre and vitamins; curd adds calcium.",
+      "shopping": [
+        "Uttapam batter",
+        "Curd",
+        "Capsicum"
+      ]
+    }
+  ]
+}

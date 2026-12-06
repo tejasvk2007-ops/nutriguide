@@ -1,0 +1,33 @@
+{
+  "challenge": [
+    {
+      "day": 1,
+      "task": "Remove one sugary drink from the house today."
+    },
+    {
+      "day": 2,
+      "task": "Read the label of one snack packet together as a family."
+    },
+    {
+      "day": 3,
+      "task": "Swap one packet snack for roasted chana or fruit."
+    },
+    {
+      "day": 4,
+      "task": "Cook one tiffin from the Tiffin Planner."
+    },
+    {
+      "day": 5,
+      "task": "Check the salt on a noodles or chips packet."
+    },
+    {
+      "day": 6,
+      "task": "Let your child pick a healthy swap for their favourite snack."
+    },
+    {
+      "day": 7,
+      "task": "Do a Pantry Audit again and compare your home score."
+    }
+  ],
+  "items": []
+}

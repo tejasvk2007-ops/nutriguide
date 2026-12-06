@@ -1,0 +1,41 @@
+{
+  "cards": [
+    {
+      "body": "Protein builds muscles and helps children grow and repair. Good cheap sources: dal, egg, curd, milk, peanuts, chana, soya. Aim for a protein food in every meal, not just at dinner.",
+      "title": "Protein \u2014 for growth"
+    },
+    {
+      "body": "Iron carries oxygen in the blood. Low iron makes children tired and less able to focus in class. Sources: ragi, spinach, dal, egg yolk, dates. Tip: vitamin C (lemon, orange, guava) helps the body absorb iron.",
+      "title": "Iron \u2014 for energy and focus"
+    },
+    {
+      "body": "Calcium builds strong bones and teeth. Sources: milk, curd, ragi, sesame seeds, leafy greens. Ragi has more calcium than rice or wheat, and it is cheap and local.",
+      "title": "Calcium \u2014 for bones"
+    },
+    {
+      "body": "Vitamins protect against illness. Vitamin A (carrot, papaya), Vitamin C (amla, guava, orange) and Vitamin D (sunlight, egg) matter most for school children. A colourful plate usually means more vitamins.",
+      "title": "Vitamins \u2014 for immunity"
+    },
+    {
+      "body": "Sugar hides in foods that look healthy: flavoured milk, 'health drinks', juices, cereals. One 200 ml mango drink has about 26g sugar \u2014 more than 6 teaspoons. Check the 'Sugars' line on the label, per 100g.",
+      "title": "The sugar trap"
+    },
+    {
+      "body": "Salt is listed as 'Sodium' on many labels \u2014 salt (g) = sodium (g) x 2.5. Instant noodles, chips and namkeen are the biggest salt sources for children. Too much salt raises blood pressure over time.",
+      "title": "Salt \u2014 read it as sodium"
+    },
+    {
+      "body": "Ads show happy children and sports stars, not the nutrition table. A food can say 'energy', 'healthy' or 'made with real fruit' and still be high in sugar. Trust the label, not the ad. In a JETIR study, 46.2% of surveyed parents said it was very difficult to reduce their children's junk food consumption \u2014 you are not alone.",
+      "title": "Ads vs labels"
+    },
+    {
+      "body": "A balanced plate: half vegetables and fruit, a quarter grains (rice / chapati / ragi), a quarter protein (dal / egg / curd). Add water, not a soft drink. This one picture is the easiest rule for parents.",
+      "title": "The balanced plate"
+    },
+    {
+      "title": "Read a label in 30 seconds",
+      "body": "1) Find the nutrition table on the back. 2) Use the 'per 100g' column, not 'per serving'. 3) Check sugar, salt and fat first \u2014 green is low, red is high. 4) Read the first three ingredients: if sugar, maida or palm oil is first, it is mostly that. Ignore the claims on the front; the table is the truth."
+    }
+  ],
+  "note": "Source for the 46.2% figure: JETIR study quoted in the project abstract. This app is for education only \u2014 it is not medical advice or a diagnosis."
+}
