@@ -118,8 +118,25 @@ app.post("/api/quiz/submit", (req, res) => {
 });
 
 // Pantry — stored in data/pantry.json (items: food ids). POST {action:"add"|"remove", foodId}
+// On Vercel the filesystem is read-only, so writes to pantry.json fail
+// with a 500. Keep the pantry in memory and treat a failed disk write
+// as non-fatal: the pantry still works for the session, it just does
+// not persist across a cold start on Vercel. Locally (node server.js)
+// the file write still works and the pantry persists.
+let pantryMemory = null;
+function loadPantry() {
+  if (!pantryMemory) {
+    try { pantryMemory = load("pantry.json"); } catch (e) { pantryMemory = { items: [], challenge: [] }; }
+    if (!Array.isArray(pantryMemory.items)) pantryMemory.items = [];
+  }
+  return pantryMemory;
+}
+function savePantry(pantry) {
+  pantryMemory = pantry;
+  try { save("pantry.json", pantry); } catch (e) { /* read-only filesystem (Vercel): keep in-memory only */ }
+}
 app.get("/api/pantry", (req, res) => {
-  const pantry = load("pantry.json");
+  const pantry = loadPantry();
   const foods = load("foods.json").foods;
   const items = pantry.items
     .map((id) => foods.find((f) => f.id === id))
@@ -146,20 +163,20 @@ app.post("/api/pantry", (req, res) => {
   }
   const foods = load("foods.json").foods;
   if (!foods.find((f) => f.id === foodId)) return res.status(404).json({ error: "Food not found" });
-  const pantry = load("pantry.json");
+  const pantry = loadPantry();
   if (action === "add") {
     if (!pantry.items.includes(foodId)) pantry.items.push(foodId);
   } else {
     pantry.items = pantry.items.filter((id) => id !== foodId);
   }
-  save("pantry.json", pantry);
+  savePantry(pantry);
   res.json({ ok: true, items: pantry.items });
 });
 
 app.delete("/api/pantry/:foodId", (req, res) => {
-  const pantry = load("pantry.json");
+  const pantry = loadPantry();
   pantry.items = pantry.items.filter((id) => id !== req.params.foodId);
-  save("pantry.json", pantry);
+  savePantry(pantry);
   res.json({ ok: true, items: pantry.items });
 });
 
