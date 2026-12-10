@@ -1,1 +1,1 @@
-{"dependencies":{"cors":"^2.8.5","express":"^4.19.2"},"description":"NutriGuide backend — Community Project BCS308P1. Node.js + Express, JSON-file datastore.","main":"server.js","name":"nutriguide-backend","scripts":{"start":"node server.js"},"version":"1.0.0"}
+{"dependencies":{"cors":"^2.8.5","express":"^4.19.2"},"description":"NutriParent backend — Community Project BCS308P1. Node.js + Express, JSON-file datastore.","main":"server.js","name":"nutriparent-backend","scripts":{"start":"node server.js"},"version":"1.0.0"}

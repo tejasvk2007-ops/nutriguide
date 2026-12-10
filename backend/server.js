@@ -1,4 +1,4 @@
-// NutriGuide backend — Community Project BCS308P1
+// NutriParent backend — Community Project BCS308P1
 // Node.js + Express, JSON-file datastore. Port 4000.
 const express = require("express");
 const cors = require("cors");
@@ -26,7 +26,7 @@ function save(name, data) {
 }
 
 app.get("/api/health", (req, res) => {
-  res.json({ status: "ok", service: "nutriguide-backend", version: "1.1.0" });
+  res.json({ status: "ok", service: "nutriparent-backend", version: "1.1.0" });
 });
 
 // Foods — with traffic-light scores attached. Typical values: check the packet.
@@ -181,4 +181,4 @@ app.delete("/api/pantry/:foodId", (req, res) => {
 });
 
 const PORT = process.env.PORT || 4000;
-app.listen(PORT, () => console.log("NutriGuide backend running on http://localhost:" + PORT));
+app.listen(PORT, () => console.log("NutriParent backend running on http://localhost:" + PORT));

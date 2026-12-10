@@ -30,10 +30,10 @@ export default function Home() {
     <div>
       <section className="cover">
         <div className="cover-copy">
-          <p className="kicker">NutriGuide &middot; A parent&rsquo;s guide to food labels</p>
+          <p className="kicker">NutriParent &middot; A parent&rsquo;s guide to food labels</p>
           <h1>Help your child eat better &mdash; one packet at a time.</h1>
           <p className="lead">
-            NutriGuide helps parents of school children read food labels, spot hidden sugar and salt,
+            NutriParent helps parents of school children read food labels, spot hidden sugar and salt,
             and plan healthy, affordable tiffins &mdash; with foods you already buy: ragi, dal, egg, curd, chana.
           </p>
           <p>

@@ -1,4 +1,4 @@
-// NutriGuide scoring — UK FSA traffic-light thresholds, per 100g.
+// NutriParent scoring — UK FSA traffic-light thresholds, per 100g.
 // Sugar: green <=5g, amber 5-22.5g, red >22.5g
 // Total fat: green <=3g, amber 3-17.5g, red >17.5g
 // Saturated fat: green <=1.5g, amber 1.5-5g, red >5g

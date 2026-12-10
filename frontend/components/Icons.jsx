@@ -1,4 +1,4 @@
-// NutriGuide icons — small inline SVGs (no emoji anywhere in the UI).
+// NutriParent icons — small inline SVGs (no emoji anywhere in the UI).
 // Stroke icons, 24x24, currentColor so they follow the text colour.
 const PATHS = {
   home: <path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5M9 21v-6h6v6" />,

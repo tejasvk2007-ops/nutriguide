@@ -1,4 +1,4 @@
-# NutriGuide — Backend
+# NutriParent — Backend
 
 Community Project BCS308P1, VTU III Sem CSE, Sahyadri College of Engineering & Management, Mangaluru. Guide: Mrs. Aparna Krishnan.
 

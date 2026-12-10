@@ -1,4 +1,4 @@
-# NutriGuide — proposed 4-person split (DRAFT, for Tejas to approve)
+# NutriParent — proposed 4-person split (DRAFT, for Tejas to approve)
 
 Community Project BCS308P1 — "Promoting Nutritional Literacy and Healthy Dietary Choices
 Among Parents of School Children". Guide: Mrs. Aparna Krishnan.

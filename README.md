@@ -1,4 +1,4 @@
-# NutriGuide — Community Project BCS308P1
+# NutriParent — Community Project BCS308P1
 
 **Topic:** "Promoting Nutritional Literacy and Healthy Dietary Choices Among Parents of School Children"
 

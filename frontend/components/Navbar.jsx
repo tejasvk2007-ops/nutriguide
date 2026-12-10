@@ -18,7 +18,7 @@ export default function Navbar() {
     <header className="masthead">
       <div className="masthead-inner">
         <Link href="/" className="brand">
-          <Icon name="leaf" size={24} /> NutriGuide<span className="brand-dot">.</span>
+          <Icon name="leaf" size={24} /> NutriParent<span className="brand-dot">.</span>
         </Link>
         <span className="brand-sub">For parents of school children</span>
         <nav className="nav-links" aria-label="Main navigation">
