@@ -17,6 +17,11 @@ export default function CheckerPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => { load(""); }, []);
+  useEffect(() => {
+    if (selected) {
+      document.getElementById("food-detail")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }, [selected]);
   async function load(query) {
     setError(""); setLoading(true);
     try {
@@ -42,41 +47,42 @@ export default function CheckerPage() {
       </div>
       {loading ? <p className="loading">Loading foods…</p> : <p className="count-line">{foods.length} foods found. {note}</p>}
 
-      {selected && (
-        <article className="paper-card detail" aria-label={"Details for " + selected.name}>
-          <div className="detail-grid">
-            <div style={{ textAlign: "center" }}>
-              <ScoreRing band={selected.score.overall} label={selected.score.overallLabel} />
-            </div>
-            <div>
-              <h2 style={{ marginTop: 0 }}>{selected.name}</h2>
-              <p className="detail-note">{selected.note}</p>
-              <NutrientBar label="Sugar" value={selected.sugar} unit="g" band={selected.score.scores.sugar} pct={(selected.sugar / RED_AT.sugar) * 100} />
-              <NutrientBar label="Total fat" value={selected.fat} unit="g" band={selected.score.scores.fat} pct={(selected.fat / RED_AT.fat) * 100} />
-              <NutrientBar label="Saturated fat" value={selected.saturatedFat} unit="g" band={selected.score.scores.saturatedFat} pct={(selected.saturatedFat / RED_AT.saturatedFat) * 100} />
-              <NutrientBar label="Salt" value={selected.salt} unit="g" band={selected.score.scores.salt} pct={(selected.salt / RED_AT.salt) * 100} />
-              <p style={{ marginTop: 12 }}><strong>Protein:</strong> {selected.protein} g per 100g</p>
-            </div>
-          </div>
-          <p className="verdict"><strong>Verdict:</strong> {selected.score.verdict}</p>
-          <div className="swap-card">
-            <p className="kicker">Swap this for</p>
-            <p><strong>{selected.swap}</strong></p>
-            <p className="muted" style={{ marginTop: 6 }}>Same craving, better numbers &mdash; and usually cheaper, too.</p>
-          </div>
-          <div style={{ marginTop: 16 }}>
-            <button className="btn btn-secondary btn-small" onClick={() => setSelected(null)}>Close this food</button>
-          </div>
-        </article>
-      )}
-
       <div className="food-list">
         {foods.map((f) => (
-          <div className="food-row" key={f.id}>
-            <button onClick={() => setSelected(f)}>
-              {f.name} <span className="cat">&mdash; {f.category}</span>
-            </button>
-            <BandTag band={f.score.overall} label={f.score.overallLabel} />
+          <div key={f.id}>
+            <div className="food-row">
+              <button onClick={() => setSelected(selected && selected.id === f.id ? null : f)}>
+                {f.name} <span className="cat">&mdash; {f.category}</span>
+              </button>
+              <BandTag band={f.score.overall} label={f.score.overallLabel} />
+            </div>
+            {selected && selected.id === f.id && (
+              <article className="paper-card detail" id="food-detail" aria-label={"Details for " + selected.name}>
+                <div className="detail-grid">
+                  <div style={{ textAlign: "center" }}>
+                    <ScoreRing band={selected.score.overall} label={selected.score.overallLabel} />
+                  </div>
+                  <div>
+                    <h2 style={{ marginTop: 0 }}>{selected.name}</h2>
+                    <p className="detail-note">{selected.note}</p>
+                    <NutrientBar label="Sugar" value={selected.sugar} unit="g" band={selected.score.scores.sugar} pct={(selected.sugar / RED_AT.sugar) * 100} />
+                    <NutrientBar label="Total fat" value={selected.fat} unit="g" band={selected.score.scores.fat} pct={(selected.fat / RED_AT.fat) * 100} />
+                    <NutrientBar label="Saturated fat" value={selected.saturatedFat} unit="g" band={selected.score.scores.saturatedFat} pct={(selected.saturatedFat / RED_AT.saturatedFat) * 100} />
+                    <NutrientBar label="Salt" value={selected.salt} unit="g" band={selected.score.scores.salt} pct={(selected.salt / RED_AT.salt) * 100} />
+                    <p style={{ marginTop: 12 }}><strong>Protein:</strong> {selected.protein} g per 100g</p>
+                  </div>
+                </div>
+                <p className="verdict"><strong>Verdict:</strong> {selected.score.verdict}</p>
+                <div className="swap-card">
+                  <p className="kicker">Swap this for</p>
+                  <p><strong>{selected.swap}</strong></p>
+                  <p className="muted" style={{ marginTop: 6 }}>Same craving, better numbers &mdash; and usually cheaper, too.</p>
+                </div>
+                <div style={{ marginTop: 16 }}>
+                  <button className="btn btn-secondary btn-small" onClick={() => setSelected(null)}>Close this food</button>
+                </div>
+              </article>
+            )}
           </div>
         ))}
         {foods.length === 0 && !error && !loading && <p style={{ padding: "18px 0" }}>No foods match that search. Try another name, or check its label below.</p>}
